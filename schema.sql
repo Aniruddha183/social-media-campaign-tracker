@@ -8,7 +8,6 @@ create table campaigns (
   start_date date not null,
   end_date date not null,
   notes text,
-  generated_caption text,
   created_at timestamp with time zone default timezone('utc'::text, now()) not null
 );
 
